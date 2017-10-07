@@ -13,3 +13,8 @@ The purpose of `FileManager` is to manage all interactions with our save files f
 1. User creates, edits, removes commodities in the ArrayList
 1. User exits app OR selects new file
 1. File is Written to Storage
+
+## Data Structure
+| SKU Number | Product Name | Size 1 | Size 2-3 | Size 4-5 | Size 6-7 | Total | Per Box |
+|------------|--------------|--------|----------|----------|----------|-------|---------|
+| 987907907  | Example Item | 0      | 1        | 2        | 3        | 6     | 1       |
